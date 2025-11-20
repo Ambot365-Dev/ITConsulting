@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Data.OleDb" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ITConsulting.DBEngine\ITConsulting.DBEngine.csproj" />
+    <ProjectReference Include="..\ITConsulting.Framework\ITConsulting.Framework.csproj" />
+    <ProjectReference Include="..\ITConsulting.Models\ITConsulting.Models.csproj" />
+  </ItemGroup>
+
+</Project>
